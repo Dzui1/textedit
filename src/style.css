@@ -62,15 +62,9 @@ select {
 
 #textbox {
     width: 100%;
-<<<<<<< HEAD
-    min-height: 95vh;
-    min-block-size: 1lh;
-    height: auto;
-=======
     height: 95vh;
     flex-grow: 1;
 
->>>>>>> bf606bc (fix chrome scroll bug)
     border: none !important;
     tab-size: 4;
     letter-spacing: 0.015cm;
